@@ -38,13 +38,6 @@ JPing attempts to open a TCP connection to the target and port. The time require
 - [.NET Framework 4.6.1](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net461) or later compatible runtime
 - Visual Studio with the **.NET desktop development** workload, if building from source
 
-## Build and run
-
-1. Open [JPing.sln](JPing/JPing.sln) in Visual Studio.
-2. Restore any required Visual Studio components if prompted.
-3. Select **Build > Build Solution**.
-4. Start the application with **Debug > Start Without Debugging** or run the generated executable from `JPing/JPing/bin/<Configuration>/`.
-
 ## Usage
 
 1. Enter the target IP address or host name.
@@ -67,13 +60,6 @@ Example entries:
 11/27/2026 6:30:05 PM | Ping example.com returned: TimedOut
 11/27/2026 6:31:00 PM | Stoped
 ```
-
-## Project structure
-
-- [JPing/](JPing/) - Visual Studio solution and Windows Forms project.
-- [Form.cs](JPing/JPing/Form.cs) - Probe execution, logging, validation, and statistics.
-- [Form.Designer.cs](JPing/JPing/Form.Designer.cs) - Windows Forms interface layout.
-- [Images/JPing.JPG](Images/JPing.JPG) - Application screenshot used above.
 
 ## Notes
 
